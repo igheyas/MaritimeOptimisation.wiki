@@ -67,3 +67,14 @@
 <img width="1496" height="830" alt="image" src="https://github.com/user-attachments/assets/9b84bba8-29cf-4321-aaa0-a689c49a997d" />
 <img width="1168" height="614" alt="image" src="https://github.com/user-attachments/assets/901a1dee-cc7e-47bd-b7eb-31181df70f36" />
 <img width="1802" height="614" alt="image" src="https://github.com/user-attachments/assets/51eec01c-8557-4456-be0d-d55ae0ccc24a" />
+
+# explain the attached paper step by step
+<img width="1906" height="988" alt="image" src="https://github.com/user-attachments/assets/d38670c2-6ad5-410c-8bae-422444a084a8" />
+<img width="1444" height="780" alt="image" src="https://github.com/user-attachments/assets/581c178b-9dd6-4dc9-aa72-49242614a210" />
+<img width="1734" height="1030" alt="image" src="https://github.com/user-attachments/assets/7d483cc2-a2ba-4ecf-9307-f462e34622a2" />
+<img width="1518" height="1080" alt="image" src="https://github.com/user-attachments/assets/776ee087-99ed-4373-8edc-20b4cb30b2cb" />
+<img width="1950" height="1126" alt="image" src="https://github.com/user-attachments/assets/a1bc6878-81f9-4577-be22-4f648c3dacc3" />
+<img width="1816" height="900" alt="image" src="https://github.com/user-attachments/assets/1e352166-6d92-46d0-b710-f7eec5316395" />
+<img width="1822" height="1070" alt="image" src="https://github.com/user-attachments/assets/b9db1f60-3242-475b-9eed-c1b1b10ea2d8" />
+<img width="1826" height="768" alt="image" src="https://github.com/user-attachments/assets/cb25d316-4189-4c0e-af1b-f4679a81e80e" />
+<img width="1940" height="872" alt="image" src="https://github.com/user-attachments/assets/d18893d9-4562-4b14-ac2b-e31311888dba" />
