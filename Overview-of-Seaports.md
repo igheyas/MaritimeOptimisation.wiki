@@ -78,3 +78,15 @@
 <img width="1822" height="1070" alt="image" src="https://github.com/user-attachments/assets/b9db1f60-3242-475b-9eed-c1b1b10ea2d8" />
 <img width="1826" height="768" alt="image" src="https://github.com/user-attachments/assets/cb25d316-4189-4c0e-af1b-f4679a81e80e" />
 <img width="1940" height="872" alt="image" src="https://github.com/user-attachments/assets/d18893d9-4562-4b14-ac2b-e31311888dba" />
+
+# could you tell me in simple language without equation what they have done to optimise truck arrivals: say the steps in plain english
+<img width="1990" height="730" alt="image" src="https://github.com/user-attachments/assets/62400c5e-9521-4834-a5d1-17fa6394c8b9" />
+<img width="1576" height="940" alt="image" src="https://github.com/user-attachments/assets/bbf2aca4-8753-4a5d-b6af-faf18e240afa" />
+<img width="1142" height="494" alt="image" src="https://github.com/user-attachments/assets/1f8b9e4c-bc88-4e75-b7fa-ee3ef66c8d52" />
+<img width="1420" height="716" alt="image" src="https://github.com/user-attachments/assets/7ada7bc6-0a0c-432e-922b-e98bb818fa88" />
+<img width="1136" height="684" alt="image" src="https://github.com/user-attachments/assets/77761c5d-b40c-4b06-95ef-142033e06afb" />
+<img width="1962" height="1068" alt="image" src="https://github.com/user-attachments/assets/83ea696f-e878-4fe4-b87a-249596c06a95" />
+<img width="1318" height="544" alt="image" src="https://github.com/user-attachments/assets/536bf844-7aff-44f9-90de-fc790a4d0603" />
+<img width="1248" height="704" alt="image" src="https://github.com/user-attachments/assets/75efc044-4986-46e0-98be-617cee8f7a76" />
+<img width="1822" height="964" alt="image" src="https://github.com/user-attachments/assets/db5a8f01-0211-4acf-b813-bceee3765baf" />
+<img width="1242" height="344" alt="image" src="https://github.com/user-attachments/assets/6acf698e-fefc-4625-8485-bcba7324065a" />
