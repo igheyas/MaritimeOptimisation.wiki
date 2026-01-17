@@ -13,3 +13,39 @@
 <img width="1498" height="1010" alt="image" src="https://github.com/user-attachments/assets/54c44af1-c9a8-4b67-bd55-ce6058d1fb84" />
 <img width="1918" height="992" alt="image" src="https://github.com/user-attachments/assets/4214d676-04ba-4df6-a006-5d9f11152d5d" />
 <img width="1254" height="294" alt="image" src="https://github.com/user-attachments/assets/c95d35d9-2db4-43c8-940c-10651b7931b0" />
+
+## Paper: Optimising truck arrival management and number of service gates at container terminals (File Name: truck optimisation)
+
+### Oh this paper deals with trucks from yard--right?
+<img width="1804" height="990" alt="image" src="https://github.com/user-attachments/assets/77678145-16e8-4a32-be22-f4673a07704e" />
+
+<img width="1670" height="552" alt="image" src="https://github.com/user-attachments/assets/d314eba6-3e45-4c64-8ca3-d4b2f5573d06" />
+
+<img width="1606" height="756" alt="image" src="https://github.com/user-attachments/assets/e447d486-d567-436f-9488-85c16d06950e" />
+
+<img width="1482" height="972" alt="image" src="https://github.com/user-attachments/assets/ea3ad462-82b9-436b-a301-2ffd80aa7720" />
+
+<img width="1290" height="536" alt="image" src="https://github.com/user-attachments/assets/ddc7e3e2-3b47-4600-b6be-c90e749bd176" />
+
+<img width="1812" height="1146" alt="image" src="https://github.com/user-attachments/assets/d84b919a-2cd6-41c4-833b-97408c819b42" />
+
+<img width="1300" height="334" alt="image" src="https://github.com/user-attachments/assets/b4f088e8-383f-4535-baab-309482fe3bc1" />
+
+#When ship comes at terminal, there must truck to unload the cargo--right?
+<img width="1820" height="922" alt="image" src="https://github.com/user-attachments/assets/227febcb-f374-4496-a41c-00e7b8b0dad5" />
+<img width="1180" height="788" alt="image" src="https://github.com/user-attachments/assets/88d31087-6cbf-49da-917f-8f58de09328b" />
+<img width="1334" height="766" alt="image" src="https://github.com/user-attachments/assets/d9b76e08-0dfd-4b0a-8453-7aa580d4c79b" />
+<img width="1034" height="652" alt="image" src="https://github.com/user-attachments/assets/e2300c6f-2e97-4580-8387-5e5a1ef10f9c" />
+<img width="1130" height="948" alt="image" src="https://github.com/user-attachments/assets/1d77dfd6-90ab-408b-8808-9554c81360b3" />
+<img width="1406" height="956" alt="image" src="https://github.com/user-attachments/assets/4a1352cb-bb3c-4814-a282-f549bceb16bc" />
+<img width="1502" height="732" alt="image" src="https://github.com/user-attachments/assets/9c72fe57-f701-48ec-acc7-d4ab1d952eb5" />
+<img width="1502" height="902" alt="image" src="https://github.com/user-attachments/assets/55e072a7-0cbb-4971-94b3-7b60e8079db0" />
+<img width="1370" height="288" alt="image" src="https://github.com/user-attachments/assets/c0cfdd1a-4429-44c4-94d0-651dc8c0b8a2" />
+
+# isn't the port need to optimise truck appointment based on ship arrival?
+<img width="1768" height="736" alt="image" src="https://github.com/user-attachments/assets/f164e06b-2321-494c-9055-0b62dad33dc7" />
+
+<img width="1600" height="1104" alt="image" src="https://github.com/user-attachments/assets/0d5fe80f-37f2-44b8-a401-54814a968eb0" />
+
+<img width="1776" height="930" alt="image" src="https://github.com/user-attachments/assets/b6a90e03-529d-4bf8-9b42-cf04c3add2de" />
+
