@@ -57,3 +57,13 @@
 <img width="1390" height="770" alt="image" src="https://github.com/user-attachments/assets/97e96332-0a19-4033-b51f-a68f599fd99a" />
 <img width="1398" height="882" alt="image" src="https://github.com/user-attachments/assets/281b4703-5f96-4fa5-8e01-0c567f80b790" />
 <img width="1954" height="862" alt="image" src="https://github.com/user-attachments/assets/d985a0c2-c00c-4465-86c5-383e678663d5" />
+
+# what is gate here
+<img width="2014" height="770" alt="image" src="https://github.com/user-attachments/assets/f7977216-2ee5-4308-a4da-ba3711c1c975" />
+<img width="1374" height="964" alt="image" src="https://github.com/user-attachments/assets/739d251a-a746-463e-a31a-0ed2bbf91ee1" />
+<img width="1518" height="940" alt="image" src="https://github.com/user-attachments/assets/dae1b2ee-8cb6-44a9-b699-6f6c562f3cd0" />
+<img width="1414" height="730" alt="image" src="https://github.com/user-attachments/assets/fa123672-c74c-46df-b191-f6f7deb87782" />
+<img width="1218" height="572" alt="image" src="https://github.com/user-attachments/assets/678c14f0-86f4-4382-9d23-1a9475f5e2d5" />
+<img width="1496" height="830" alt="image" src="https://github.com/user-attachments/assets/9b84bba8-29cf-4321-aaa0-a689c49a997d" />
+<img width="1168" height="614" alt="image" src="https://github.com/user-attachments/assets/901a1dee-cc7e-47bd-b7eb-31181df70f36" />
+<img width="1802" height="614" alt="image" src="https://github.com/user-attachments/assets/51eec01c-8557-4456-be0d-d55ae0ccc24a" />
