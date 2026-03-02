@@ -15,3 +15,8 @@ import sys
 ```
 
 <img width="1452" height="356" alt="image" src="https://github.com/user-attachments/assets/b1c51c7f-b2f4-47f7-95b6-62ed9dab8dd2" />
+
+```python
+import pulp
+print(pulp.__version__)
+```
