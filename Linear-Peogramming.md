@@ -21,3 +21,11 @@ import pulp
 print(pulp.__version__)
 ```
 <img width="1550" height="740" alt="image" src="https://github.com/user-attachments/assets/401545d6-7b29-4925-b5af-d6ea95974851" />
+
+<img width="1038" height="122" alt="image" src="https://github.com/user-attachments/assets/b5193a21-5b91-462c-938b-4088606c7c30" />
+
+<img width="1708" height="774" alt="image" src="https://github.com/user-attachments/assets/1a40c30e-28b3-4c67-aff6-93b503072d61" />
+<img width="862" height="320" alt="image" src="https://github.com/user-attachments/assets/527e1a20-de58-4d11-8e7c-466415138bfa" />
+<img width="1316" height="518" alt="image" src="https://github.com/user-attachments/assets/9fdaacb8-6bb9-465e-bad3-8fb789ee5e08" />
+<img width="1114" height="780" alt="image" src="https://github.com/user-attachments/assets/c0385574-fc4c-4ce3-b24b-1db7523cd06c" />
+<img width="1342" height="530" alt="image" src="https://github.com/user-attachments/assets/43a5a81d-a1d8-48c0-ac14-7b15f36ba76d" />
