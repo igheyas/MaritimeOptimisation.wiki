@@ -20,3 +20,4 @@ import sys
 import pulp
 print(pulp.__version__)
 ```
+<img width="1550" height="740" alt="image" src="https://github.com/user-attachments/assets/401545d6-7b29-4925-b5af-d6ea95974851" />
