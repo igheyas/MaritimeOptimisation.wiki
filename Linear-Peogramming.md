@@ -31,3 +31,7 @@ print(pulp.__version__)
 <img width="1342" height="530" alt="image" src="https://github.com/user-attachments/assets/43a5a81d-a1d8-48c0-ac14-7b15f36ba76d" />
 <img width="1814" height="500" alt="image" src="https://github.com/user-attachments/assets/ee59a79b-108d-4bb8-8f19-c096b69ee1bf" />
 <img width="1848" height="598" alt="image" src="https://github.com/user-attachments/assets/83858af4-cdfa-4910-9371-d6a30336d063" />
+<img width="1338" height="890" alt="image" src="https://github.com/user-attachments/assets/8bfeb54f-56c5-46a6-8aa0-ef461709c332" />
+<img width="1254" height="1034" alt="image" src="https://github.com/user-attachments/assets/1bf2d1e7-9d80-430e-acda-e4ebb83fea25" />
+<img width="1730" height="1094" alt="image" src="https://github.com/user-attachments/assets/f9a35263-e4f3-4cb8-8e11-ae257313ac38" />
+<img width="1966" height="688" alt="image" src="https://github.com/user-attachments/assets/76128b94-585c-4a2d-b8eb-74196e3e30a9" />
