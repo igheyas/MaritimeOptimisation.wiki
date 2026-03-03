@@ -46,3 +46,7 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAA
 <img width="1274" height="614" alt="image" src="https://github.com/user-attachments/assets/fb42b88b-cf5c-465d-a511-816f69d01a55" />
 
 [The digits for last three columns: s1,s2,s3--In first of the last three columns, s1=1 in the first row, in second row, in the second of the last three digits s2=1, so in second row-the last three columns are 0,1,0]
+
+<img width="1468" height="788" alt="image" src="https://github.com/user-attachments/assets/a26f4931-a38a-456d-ac7b-e425ae8f756e" />
+<img width="1600" height="1044" alt="image" src="https://github.com/user-attachments/assets/98f9665b-3695-4e65-bc0a-fa35f35ce85a" />
+
