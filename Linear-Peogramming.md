@@ -39,3 +39,10 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAA
 
 <img width="1802" height="690" alt="image" src="https://github.com/user-attachments/assets/5eb844f0-11f4-4a77-a529-17f77c0a4d35" />
 <img width="1514" height="482" alt="image" src="https://github.com/user-attachments/assets/d1012676-c1e8-45c4-8051-7a16c1b334ed" />
+<img width="1492" height="832" alt="image" src="https://github.com/user-attachments/assets/0097adae-9c07-4c2a-8fcf-ecc9a664e6c3" />
+<img width="1516" height="446" alt="image" src="https://github.com/user-attachments/assets/8c0961dc-09b5-4137-a023-65020c8155cf" />
+<img width="1650" height="326" alt="image" src="https://github.com/user-attachments/assets/0a4d492c-859d-47f6-9868-cbee1e4c84ef" />
+<img width="1816" height="1024" alt="image" src="https://github.com/user-attachments/assets/dfde1a21-4157-489f-8f9a-3fcc6148a006" />
+<img width="1274" height="614" alt="image" src="https://github.com/user-attachments/assets/fb42b88b-cf5c-465d-a511-816f69d01a55" />
+
+[The digits for last three columns: s1,s2,s3--In first of the last three columns, s1=1 in the first row, in second row, in the second of the last three digits s2=1, so in second row-the last three columns are 0,1,0]
