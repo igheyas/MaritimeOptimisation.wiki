@@ -156,3 +156,10 @@ fffffffffffffffffffffffffffffffffffffffffffff
 <img width="1450" height="678" alt="image" src="https://github.com/user-attachments/assets/8e8b39a4-b8f2-4278-8718-20264556271b" />
 <img width="1354" height="1204" alt="image" src="https://github.com/user-attachments/assets/7ce5a539-e0d2-4b78-a4cc-aceef7d12c46" />
 <img width="1310" height="614" alt="image" src="https://github.com/user-attachments/assets/f0a116e0-7b03-4849-9193-5d3a423f7b4d" />
+
+# Simplex
+<img width="1660" height="712" alt="image" src="https://github.com/user-attachments/assets/4cc1c5a4-0ae0-4f07-a659-da2ff04cf14e" />
+<img width="1638" height="706" alt="image" src="https://github.com/user-attachments/assets/3dcb52cc-a9c6-4f71-8812-6d029ca1130e" />
+<img width="1740" height="632" alt="image" src="https://github.com/user-attachments/assets/382e5095-6ace-47da-83b2-f106a5a61dc9" />
+<img width="1566" height="950" alt="image" src="https://github.com/user-attachments/assets/494efef1-20b9-469e-a2d7-2cdf6229d3d8" />
+
