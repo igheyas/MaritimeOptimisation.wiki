@@ -275,3 +275,29 @@ ddddddddddddddddddddddddd
 <img width="1448" height="1058" alt="image" src="https://github.com/user-attachments/assets/a51e5a58-0158-4b24-a525-6db5890ffa73" />
 <img width="1778" height="814" alt="image" src="https://github.com/user-attachments/assets/bb230861-2f0d-4fd5-8282-ee0c1349b82f" />
 <img width="1870" height="286" alt="image" src="https://github.com/user-attachments/assets/49d6d2e4-7437-40bf-8537-bea377f086be" />
+
+2000000000000000000000000000000000000000000000000000000
+
+# Simplex Vs Interior Point Method
+
+<img width="2080" height="1192" alt="image" src="https://github.com/user-attachments/assets/428f2a7b-d2dc-43a0-83bd-4c6669e9949a" />
+
+<img width="1538" height="778" alt="image" src="https://github.com/user-attachments/assets/ea301765-107c-4b3b-b2ed-99cfee88db38" />
+
+<img width="1244" height="658" alt="image" src="https://github.com/user-attachments/assets/f942530d-400b-4a94-85d1-4f722009c261" />
+
+<img width="1132" height="596" alt="image" src="https://github.com/user-attachments/assets/d717481c-11ac-4fca-a8e8-8f66aa8ea336" />
+
+<img width="1510" height="524" alt="image" src="https://github.com/user-attachments/assets/660d1eec-f5e9-4258-8129-bf5c4337074b" />
+
+<img width="1272" height="560" alt="image" src="https://github.com/user-attachments/assets/d0795ab8-dace-48c5-8e06-41b82cbad91d" />
+
+<img width="1330" height="778" alt="image" src="https://github.com/user-attachments/assets/a18586f1-2e3e-4afe-a296-c4637b9cb89d" />
+
+<img width="1682" height="972" alt="image" src="https://github.com/user-attachments/assets/6ba613cd-f073-459b-b151-7fa33fa15c9b" />
+
+<img width="1664" height="1120" alt="image" src="https://github.com/user-attachments/assets/2e4f0d9b-9be3-4c81-b387-2e3ff612480b" />
+
+<img width="1348" height="850" alt="image" src="https://github.com/user-attachments/assets/9a7b0378-a736-47b6-bc86-c67d8f84ce07" />
+<img width="1488" height="582" alt="image" src="https://github.com/user-attachments/assets/08be7930-a182-4b91-9517-eb75886a7a21" />
+<img width="1764" height="772" alt="image" src="https://github.com/user-attachments/assets/8befd9d3-b45f-41f0-92ad-6449628a1deb" />
