@@ -3,3 +3,5 @@
 
 
 [2) Linear Programming](https://github.com/igheyas/MaritimeOptimisation/wiki/Linear-Peogramming)
+
+[3) Mixed Integer Programming]()
